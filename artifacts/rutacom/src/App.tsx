@@ -1,42 +1,11 @@
-import { Switch, Route, Router as WouterRouter } from "wouter";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { Toaster } from "@/components/ui/toaster";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import NotFound from "@/pages/not-found";
-
-const queryClient = new QueryClient();
-
-function Home() {
+export default function App() {
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-background">
-      <div className="text-center space-y-3">
-        <h1 className="text-3xl font-bold text-foreground">RutaCom</h1>
-        <p className="text-muted-foreground">Paste your App.jsx code to get started.</p>
-      </div>
+    <div style={{ padding: '40px', textAlign: 'center', backgroundColor: '#1e293b', color: 'white', height: '100vh' }}>
+      <h1 style={{ fontSize: '30px' }}>RutaCom V32</h1>
+      <p>¡Si ves esto, el pegado funcionó!</p>
+      <button style={{ background: '#2563eb', color: 'white', padding: '15px 30px', borderRadius: '10px', border: 'none', marginTop: '20px' }}>
+        Probar Botón
+      </button>
     </div>
   );
 }
-
-function Router() {
-  return (
-    <Switch>
-      <Route path="/" component={Home} />
-      <Route component={NotFound} />
-    </Switch>
-  );
-}
-
-function App() {
-  return (
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <Router />
-        </WouterRouter>
-        <Toaster />
-      </TooltipProvider>
-    </QueryClientProvider>
-  );
-}
-
-export default App;
