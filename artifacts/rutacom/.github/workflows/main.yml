@@ -1,4 +1,4 @@
-name: Build RutaCom APK
+iname: Build RutaCom APK
 
 on:
   push:
