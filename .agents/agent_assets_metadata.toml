@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "DOca03vjRk9Wwg1X58gvG"
+uri = "file://artifacts/rutacom/.github/workflows/main.yml"
+type = "unspecified"
+title = "GitHub Actions - Build RutaCom APK (main.yml)"
