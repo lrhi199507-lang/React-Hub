@@ -1,4 +1,4 @@
-iname: Build RutaCom APK
+iname: Build APK
 
 on:
   push:
@@ -69,6 +69,6 @@ jobs:
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: RutaCom-debug-apk
+          nam-debug-apk
           path: artifacts/rutacom/android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 30
